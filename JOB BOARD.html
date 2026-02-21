@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JOB BOARD</title>
+
+  <style>
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  padding: 40px 65px;
+}
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f2f6ff;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 30px;
+      background-color: #2c3e50;
+      color: white;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    .login-btn {
+      padding: 8px 15px;
+      background-color: #3498db;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    nav {
+      text-align: center;
+      padding: 12px;
+      background-color: white;
+    }
+
+    nav a {
+      margin: 20px;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+
+    main {
+      padding: 30px;
+    }
+
+    article {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+    }
+
+    /* Hero section */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .hero-text {
+      max-width: 50%;
+    }
+
+    .hero-image img {
+      width: 100%;
+      max-width: 400px;
+    }
+
+ .hero-image img {
+      width: 100%;
+      max-width: 550px;
+    }
+.hero-image img {
+      width: 100%;
+      max-width: 400px;
+    }
+
+
+
+    select {
+      padding: 15px;
+      margin-right: 12px;
+      border-radius: 7px;
+    }
+
+    button {
+      padding: 10px 15px;
+      border: 1px solid black;
+      border-radius: 5px;
+      cursor: pointer;
+      background-color: #28a745;
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background-color: #2c3e50;
+      color: white;
+    }
+
+    
+    #loginBox {
+      background: white;
+      color: black;
+      padding: 15px;
+      border-radius: 8px;
+      position: absolute;
+      top: 80px;
+      right: 30px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    #loginBox label {
+      display: block;
+      margin-top: 10px;
+      margin-bottom: 5px;
+    }
+
+    #loginBox input {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+    }
+
+    #loginBox button {
+      width: 100%;
+      background-color: #3498db;
+      border: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>JOB BOARD</h1>
+    <button class="login-btn" onclick="openLogin()">Login</button>
+
+    <div id="loginBox" style="display:none;">
+      <form onsubmit="return loginUser()">
+        <h2>Login</h2>
+        <label>Username:</label>
+        <input type="text" id="username" required>
+        <label>Password:</label>
+        <input type="password" id="password" required>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </header>
+
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#jobs">Different Jobs</a>
+  <a href="#pages">Pages</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+<article>
+<div class="hero-image">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.LfoaqHGGPfPxUXxBIZpUiQHaE8?pid=Api&P=0&h=180.png"
+             alt="intro of our website" align="right">
+</div>
+</article>
+
+
+  <h2>Welcome to Job Board</h2>
+  <p>Intro about your site.</p>
+</section>
+
+<section id="jobs">
+  <h2>Different Jobs</h2>
+  <ul>
+    <li>Software Engineer – Remote – Google</li>
+    <li>Data Analyst – Bangalore – Flipkart</li>
+    <li>Web Developer – Mumbai – TCS</li>
+  </ul>
+</section>
+<article>
+<div class="hero-image">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.t3JCj8SH8jhETjBJHFWe1wHaEO?pid=Api&P=0&h=180.png"
+             alt="different jobs" align="right">
+</div>
+</article>
+
+
+<section id="pages">
+  <h2>Pages</h2>
+  <p>Info about other pages like About, Blog, FAQ.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: example@mail.com</p>
+  <p>Phone: +91-9876543210</p>
+</section>
+
+<nav>
+<form>
+<label>Search Bar</labe>
+<input type="text" id="job" name="Search">
+</form>
+</nav>
+<script>
+  function serchJobs() {
+    document.getElementById('job').click();
+  }
+</script>
+
+
+
+
+
+  <main>
+
+    <article class="hero">
+      <div class="hero-text">
+        <h2>Find Your Dream Job.</h2>
+        <p>200+ Jobs Listed</p>
+        <p>Curated roles from 200+ top tech firms.</p>
+      </div>
+
+      <div class="hero-image">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.z2vxOdjHOfyns4n1ghmNBwHaFS?pid=Api&P=0&h=180.png"
+             alt="People searching for jobs">
+      </div>
+    </article>
+
+<article>
+  <button type="button" onclick="uploadResume()">Upload Resume</button>
+
+  <form>
+    <label for="resume-upload">Upload document</label>
+    <input type="file" id="resume-upload" name="resume" />
+  </form>
+</article>
+
+<script>
+  function uploadResume() {
+    document.getElementById('resume-upload').click();
+  }
+</script>
+
+    <article>
+      <select>
+        <option>Select Category</option>
+        <option>Software Development</option>
+        <option>Marketing</option>
+        <option>Finance</option>
+        <option>Design</option>
+      </select>
+
+      <select>
+        <option>Select Location</option>
+        <option>Delhi</option>
+        <option>Mumbai</option>
+        <option>Bangalore</option>
+        <option>Hyderabad</option>
+      </select>
+
+      <button onclick="findJob()">Find Job</button>
+    </article>
+
+  </main>
+
+  <footer>
+    <nav>
+      <a href="#">
+        About
+        <p>This website is designed to help and motivate all freshers and learners in acquiring a job with trust and faith.</p>
+      </a>
+
+      <a href="#">
+        Email
+        <p>jobboard@gmail.com</p>
+      </a>
+    </nav>
+  </footer>
+
+  <script>
+    function openLogin() {
+      document.getElementById("loginBox").style.display = "block";
+    }
+
+    function loginUser() {
+      var user = document.getElementById("username").value;
+      var pass = document.getElementById("password").value;
+
+      if (user === "admin" && pass === "1234") {
+        alert("Login Successful!");
+      } else {
+        alert("Invalid Username or Password");
+      }
+      return false; // prevent page reload
+    }
+
+    function findJob() {
+      let category = document.querySelectorAll("select")[0].value;
+      let location = document.querySelectorAll("select")[1].value;
+
+      if (category === "Select Category" || location === "Select Location") {
+        alert("Please select both Category and Location");
+      } else {
+        alert("Searching jobs in " + location + " for " + category);
+      }
+    }
+  </script>
+
+</body>
+</html>
